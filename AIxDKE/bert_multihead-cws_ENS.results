@@ -1,0 +1,165 @@
+Normalized ENS metrics_weights:
+tensor([0.6585, 0.1232, 0.2249, 2.9934], device='cuda:0')
+tensor([0.4511, 1.5489], device='cuda:0')
+tensor([0.2388, 0.1590, 2.6022], device='cuda:0')
+tensor([0.1445, 1.8555], device='cuda:0')
+tensor([0.2004, 1.7996], device='cuda:0')
+tensor([0.2467, 2.5012, 0.2522], device='cuda:0')
+tensor([0.2872, 2.4137, 0.2990], device='cuda:0')
+tensor([1.1126, 1.7835, 0.1039], device='cuda:0')
+
+EPOCH 1/20
+TRAIN LOSS: 12.1691, SCORE LOSS: 1.4346, METRICS LOSS: 10.7345
+VALID LOSS: 6.4617, SCORE LOSS: 0.8111, METRICS LOSS: 5.6506
+VALID ACCURACY: 0.6802
+              precision    recall  f1-score   support
+
+         LOW     0.0000    0.0000    0.0000        15
+      MEDIUM     0.6585    0.9225    0.7684      2000
+        HIGH     0.7563    0.4295    0.5479      1539
+    CRITICAL     0.0000    0.0000    0.0000       130
+
+    accuracy                         0.6802      3684
+   macro avg     0.3537    0.3380    0.3291      3684
+weighted avg     0.6734    0.6802    0.6460      3684
+
+EPOCH 2/20
+TRAIN LOSS: 10.9948, SCORE LOSS: 0.9701, METRICS LOSS: 10.0247
+VALID LOSS: 5.7927, SCORE LOSS: 0.7944, METRICS LOSS: 4.9983
+VALID ACCURACY: 0.6971
+              precision    recall  f1-score   support
+
+         LOW     0.0000    0.0000    0.0000        15
+      MEDIUM     0.7274    0.8470    0.7826      2000
+        HIGH     0.7370    0.5263    0.6141      1539
+    CRITICAL     0.3092    0.4923    0.3798       130
+   micro avg     0.7007    0.6971    0.6989      3684
+
+   macro avg     0.4434    0.4664    0.4441      3684
+weighted avg     0.7137    0.6971    0.6948      3684
+
+EPOCH 3/20
+TRAIN LOSS: 10.5025, SCORE LOSS: 0.8002, METRICS LOSS: 9.7023
+VALID LOSS: 5.8117, SCORE LOSS: 0.7449, METRICS LOSS: 5.0669
+VALID ACCURACY: 0.7047
+              precision    recall  f1-score   support
+
+         LOW     0.1000    0.2667    0.1455        15
+      MEDIUM     0.7256    0.8500    0.7829      2000
+        HIGH     0.7348    0.5491    0.6285      1539
+    CRITICAL     0.3287    0.3615    0.3443       130
+   micro avg     0.7062    0.7047    0.7054      3684
+
+   macro avg     0.4723    0.5068    0.4753      3684
+weighted avg     0.7129    0.7047    0.7003      3684
+
+EPOCH 4/20
+TRAIN LOSS: 10.0763, SCORE LOSS: 0.6851, METRICS LOSS: 9.3913
+VALID LOSS: 5.5919, SCORE LOSS: 0.7211, METRICS LOSS: 4.8708
+VALID ACCURACY: 0.7375
+              precision    recall  f1-score   support
+
+         LOW     0.0789    0.2000    0.1132        15
+      MEDIUM     0.7652    0.8540    0.8072      2000
+        HIGH     0.7649    0.6257    0.6883      1539
+    CRITICAL     0.3282    0.3308    0.3295       130
+   micro avg     0.7423    0.7375    0.7399      3684
+
+   macro avg     0.4843    0.5026    0.4846      3684
+weighted avg     0.7469    0.7375    0.7379      3684
+
+EPOCH 5/20
+TRAIN LOSS: 9.6702, SCORE LOSS: 0.5522, METRICS LOSS: 9.1180
+VALID LOSS: 6.0071, SCORE LOSS: 0.7727, METRICS LOSS: 5.2345
+VALID ACCURACY: 0.7071
+              precision    recall  f1-score   support
+
+         LOW     0.0789    0.2000    0.1132        15
+      MEDIUM     0.7331    0.8515    0.7879      2000
+        HIGH     0.7421    0.5517    0.6329      1539
+    CRITICAL     0.3205    0.3846    0.3497       130
+   micro avg     0.7116    0.7071    0.7093      3684
+
+   macro avg     0.4687    0.4969    0.4709      3684
+weighted avg     0.7197    0.7071    0.7049      3684
+
+EPOCH 6/20
+TRAIN LOSS: 9.3456, SCORE LOSS: 0.4491, METRICS LOSS: 8.8965
+VALID LOSS: 6.0528, SCORE LOSS: 0.7718, METRICS LOSS: 5.2811
+VALID ACCURACY: 0.7161
+              precision    recall  f1-score   support
+
+         LOW     0.0600    0.2000    0.0923        15
+      MEDIUM     0.7321    0.8675    0.7941      2000
+        HIGH     0.7502    0.5660    0.6452      1539
+    CRITICAL     0.3718    0.2231    0.2788       130
+   micro avg     0.7210    0.7161    0.7185      3684
+
+   macro avg     0.4785    0.4641    0.4526      3684
+weighted avg     0.7242    0.7161    0.7108      3684
+
+EPOCH 7/20
+TRAIN LOSS: 9.0723, SCORE LOSS: 0.3663, METRICS LOSS: 8.7061
+VALID LOSS: 6.0368, SCORE LOSS: 0.7736, METRICS LOSS: 5.2633
+VALID ACCURACY: 0.6995
+              precision    recall  f1-score   support
+
+         LOW     0.0375    0.2000    0.0632        15
+      MEDIUM     0.7305    0.8335    0.7786      2000
+        HIGH     0.7184    0.5718    0.6368      1539
+    CRITICAL     0.2967    0.2077    0.2443       130
+   micro avg     0.7007    0.6995    0.7001      3684
+
+   macro avg     0.4458    0.4532    0.4307      3684
+weighted avg     0.7073    0.6995    0.6976      3684
+
+EPOCH 8/20
+TRAIN LOSS: 8.8713, SCORE LOSS: 0.2965, METRICS LOSS: 8.5748
+VALID LOSS: 6.0894, SCORE LOSS: 0.7515, METRICS LOSS: 5.3379
+VALID ACCURACY: 0.7161
+              precision    recall  f1-score   support
+
+         LOW     0.0571    0.2667    0.0941        15
+      MEDIUM     0.7443    0.8455    0.7917      2000
+        HIGH     0.7420    0.5848    0.6541      1539
+    CRITICAL     0.3554    0.3308    0.3426       130
+   micro avg     0.7176    0.7161    0.7168      3684
+
+   macro avg     0.4747    0.5069    0.4706      3684
+weighted avg     0.7268    0.7161    0.7155      3684
+
+EPOCH 9/20
+TRAIN LOSS: 8.7308, SCORE LOSS: 0.2481, METRICS LOSS: 8.4827
+VALID LOSS: 5.9999, SCORE LOSS: 0.7532, METRICS LOSS: 5.2467
+VALID ACCURACY: 0.7134
+              precision    recall  f1-score   support
+
+         LOW     0.0380    0.2000    0.0638        15
+      MEDIUM     0.7442    0.8335    0.7863      2000
+        HIGH     0.7323    0.5991    0.6590      1539
+    CRITICAL     0.3673    0.2769    0.3158       130
+   micro avg     0.7149    0.7134    0.7141      3684
+
+   macro avg     0.4705    0.4774    0.4562      3684
+weighted avg     0.7231    0.7134    0.7136      3684
+
+Early stopping - overfitting identified - saving best epoch: 4
+TRAINING TIME ON (cuda): 00h:14m:38s on 9 epochs
+
+BEST EPOCH: 4
+
+TRAIN LOSS: 10.0763, SCORE LOSS: 0.6851, METRICS LOSS: 9.3913
+VALID LOSS: 5.5919, SCORE LOSS: 0.7211, METRICS LOSS: 4.8708
+VALID ACCURACY: 0.7375
+MACRO F1-SCORE: 0.4846
+
+              precision    recall  f1-score   support
+
+         LOW     0.0789    0.2000    0.1132        15
+      MEDIUM     0.7652    0.8540    0.8072      2000
+        HIGH     0.7649    0.6257    0.6883      1539
+    CRITICAL     0.3282    0.3308    0.3295       130
+   micro avg     0.7423    0.7375    0.7399      3684
+
+   macro avg     0.4843    0.5026    0.4846      3684
+weighted avg     0.7469    0.7375    0.7379      3684
