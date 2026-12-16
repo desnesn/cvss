@@ -635,7 +635,7 @@ sev_class_distribution(train_metrics, valid_metrics, train_metrics + valid_metri
 ######################
 
 max_length = 512
-batch_size = 15
+batch_size = 16
 num_epochs = 20
 
 bert_model_name = 'bert-base-uncased'
