@@ -14,6 +14,8 @@ import pandas as pd
 import pickle
 import textwrap
 import torch
+import random
+import numpy as np
 
 from collections import Counter
 from datetime import datetime, timedelta
@@ -371,6 +373,16 @@ os.system('cat /etc/redhat-release')
 os.system('uname -r')
 
 device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+
+# Reproducibility
+SEED = 42
+random.seed(SEED)
+np.random.seed(SEED)
+torch.manual_seed(SEED)
+if torch.cuda.is_available():
+    torch.cuda.manual_seed_all(SEED)
+    torch.backends.cudnn.deterministic = True
+    torch.backends.cudnn.benchmark = False
 
 print(f"Device: {device}")
 print()
